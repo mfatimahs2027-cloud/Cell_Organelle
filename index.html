@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cell Organelles By Mahnoor Fatima | Overview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 32px;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    header .logo {
+      font-weight: 600;
+    }
+
+    header nav {
+      display: flex;
+      gap: 18px;
+      opacity: 0.8;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px 80px;
+    }
+
+    .hero {
+      text-align: center;
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(40px, 6vw, 64px);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      opacity: 0.8;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 10px 22px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid #444;
+      background: transparent;
+      color: #f5f5f5;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .btn-primary {
+      background: #f5f5f5;
+      color: #000;
+      border-color: #f5f5f5;
+    }
+
+    .btn:hover {
+      border-color: #fff;
+      background: #fff;
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      background: #e5e5e5;
+      border-color: #e5e5e5;
+    }
+
+    .content {
+      width: 100%;
+      max-width: 960px;
+      margin-top: 40px;
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #333;
+      border-radius: 18px;
+      padding: 20px 18px 22px;
+      background: radial-gradient(circle at top left, #222 0, #050505 55%);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 6px;
+    }
+
+    .card-function {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      opacity: 0.7;
+      margin-bottom: 10px;
+    }
+
+    .card-details {
+      font-size: 14px;
+      line-height: 1.6;
+      opacity: 0.9;
+      margin-bottom: 10px;
+    }
+
+    .importance {
+      font-size: 14px;
+      opacity: 0.85;
+      margin-top: 8px;
+      border-left: 3px solid #666;
+      padding-left: 10px;
+    }
+
+    .remember {
+      margin-top: 40px;
+      border-radius: 18px;
+      border: 1px solid #333;
+      padding: 22px 20px;
+      background: linear-gradient(135deg, #181818, #050505);
+    }
+
+    .remember-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 10px;
+    }
+
+    .remember ul {
+      list-style: none;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .remember li::before {
+      content: "• ";
+      opacity: 0.7;
+    }
+
+    footer {
+      border-top: 1px solid #222;
+      padding: 18px 32px 22px;
+      font-size: 11px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      opacity: 0.7;
+    }
+
+    footer .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Cell Organelles</div>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#organelles">Organelles</a>
+      <a href="#remember">Quick Guide</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="overview">
+      <img src="https://i.pinimg.com/1200x/dd/e2/48/dde2481036e2bdf746354a179b90622d.jpg">
+      <h1 class="hero-title">Inside the Cell</h1>
+      <p class="hero-subtitle">
+        A clean, simple snapshot of key organelles—what they do, why they matter, and how they keep the cell alive.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary">View Organelles</button>
+        <button class="btn">Quick Memory Guide</button>
+      </div>
+    </section>
+
+    <section class="content" id="organelles">
+      <div class="section-grid">
+
+        <!-- 1. Ribosomes -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/08/7b/dc/087bdc7e59deb6c9f8284a67129fe722.jpg">
+          <h2 class="card-title">Ribosomes</h2>
+          <div class="card-function">Function: Make proteins</div>
+          <div class="card-details">
+            Ribosomes are like tiny factory workers that build proteins by following DNA instructions.
+            <ul>
+              <li>Very small structures</li>
+              <li>Free-floating or attached to Rough ER</li>
+              <li>Read genetic instructions to build proteins</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Proteins are essential for growth, repair, and chemical reactions. Without ribosomes, the cell cannot survive.
+          </div>
+        </article>
+
+        <!-- 2. Rough ER -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/dd/e2/48/dde2481036e2bdf746354a179b90622d.jpg">
+          <h2 class="card-title">Rough Endoplasmic Reticulum</h2>
+          <div class="card-function">Function: Protein processing</div>
+          <div class="card-details">
+            The Rough ER is like a protein assembly line where ribosomes build proteins and send them for processing.
+            <ul>
+              <li>Ribosomes attached (makes it “rough”)</li>
+              <li>Proteins fold and process inside</li>
+              <li>Sends proteins to the Golgi</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Helps produce and prepare proteins used inside the cell or sent throughout the body.
+          </div>
+        </article>
+
+        <!-- 3. Smooth ER -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/8c/97/66/8c976647f5ac28169f2e615be0dbd2b7.jpg">
+          <h2 class="card-title">Smooth Endoplasmic Reticulum</h2>
+          <div class="card-function">Function: Lipid production & detox</div>
+          <div class="card-details">
+            The Smooth ER works like a chemical lab, producing lipids and removing harmful substances.
+            <ul>
+              <li>No ribosomes (smooth appearance)</li>
+              <li>Makes lipids & steroids</li>
+              <li>Breaks down toxins</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Lipids build cell membranes, and detoxification protects the cell from damage.
+          </div>
+        </article>
+
+        <!-- 4. Golgi Apparatus -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/0e/e0/dc/0ee0dc21db070af528dfab79ad4b3ad8.jpg">
+          <h2 class="card-title">Golgi Apparatus</h2>
+          <div class="card-function">Function: Packaging & shipping</div>
+          <div class="card-details">
+            The Golgi is like a post office, packaging proteins and sending them to the right destination.
+            <ul>
+              <li>Receives proteins from ER</li>
+              <li>Sorts & modifies them</li>
+              <li>Packs into vesicles</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Ensures proteins reach the correct parts of the cell or body.
+          </div>
+        </article>
+
+        <!-- 5. Mitochondria -->
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/27/27/d6/2727d6f5a4669fef6c19c276c2788816.jpg">
+          <h2 class="card-title">Mitochondria</h2>
+          <div class="card-function">Function: Energy production</div>
+          <div class="card-details">
+            Mitochondria are the power plants of the cell, producing ATP energy.
+            <ul>
+              <li>Use oxygen & nutrients</li>
+              <li>Generate ATP</li>
+              <li>Have their own DNA</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Cells need energy to grow, divide, and function.
+          </div>
+        </article>
+
+        <!-- 6. Lysosomes -->
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/9d/74/33/9d743380f748e67fcc887571725b5ae0.jpg">
+          <h2 class="card-title">Lysosomes</h2>
+          <div class="card-function">Function: Waste breakdown</div>
+          <div class="card-details">
+            Lysosomes are recycling centers that break down waste and damaged parts.
+            <ul>
+              <li>Contain digestive enzymes</li>
+              <li>Recycle old organelles</li>
+              <li>Remove unwanted materials</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Keep the cell clean and reuse materials efficiently.
+          </div>
+        </article>
+
+        <!-- 7. Plasma Membrane -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/af/22/b6/af22b6ce0c5ffd2bc837e345038a443d.jpg">
+          <h2 class="card-title">Plasma Membrane</h2>
+          <div class="card-function">Function: Controls entry/exit</div>
+          <div class="card-details">
+            The plasma membrane acts like a security gate, controlling what enters and leaves.
+            <ul>
+              <li>Surrounds the cell</li>
+              <li>Made of lipids & proteins</li>
+              <li>Keeps internal environment stable</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Protects the cell and maintains balance.
+          </div>
+        </article>
+
+        <!-- 8. Cell Wall -->
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/cc/06/04/cc0604f646e32dc19ee6006a9ba87591.jpg">
+          <h2 class="card-title">Cell Wall</h2>
+          <div class="card-function">Function: Support & protection</div>
+          <div class="card-details">
+            The cell wall is like a strong brick wall around a building.
+            <ul>
+              <li>Found in plants, fungi, bacteria</li>
+              <li>Mainly cellulose in plants</li>
+              <li>Helps maintain shape</li>
+            </ul>
+          </div>
+          <div class="importance">
+            Prevents plant cells from bursting and keeps structure strong.
+          </div>
+        </article>
+
+      </div>
+
+      <section class="remember" id="remember">
+        <h3 class="remember-title">Simple way to remember</h3>
+        <ul>
+          <li>Ribosomes → build proteins</li>
+          <li>Rough ER → protein processing</li>
+          <li>Smooth ER → lipids & detox</li>
+          <li>Golgi Apparatus → packaging & shipping</li>
+          <li>Mitochondria → energy (ATP)</li>
+          <li>Lysosomes → waste breakdown</li>
+          <li>Plasma Membrane → controls entry/exit</li>
+          <li>Cell Wall → support & protection</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2026 Cell Organelles By Mahnoor Fatima</div>
+    <div class="links">
+      <span>Biology Notes</span>
+      <span>Study Mode</span>
+      <span>Terms</span>
+      <span>Privacy</span>
+    </div>
+  </footer>
+</body>
+</html>
